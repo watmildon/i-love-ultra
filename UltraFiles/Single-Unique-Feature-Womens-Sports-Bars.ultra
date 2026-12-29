@@ -23,7 +23,7 @@ style:
       paint:
         icon-color: "#EE7733"
         text-color: "#FFFFFF"
-  extends: https://api.protomaps.com/styles/v5/dark/en.json?key=f8eceeaad6896c92
+  extends: https://styles.trailsta.sh/dark-matter.json
 ---
 // testing location, United States/North America: https://overpass-ultra.us/#m=3.72/37.69/-100.35
 [out:json][timeout:500];

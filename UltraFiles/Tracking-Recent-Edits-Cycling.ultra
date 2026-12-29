@@ -9,7 +9,7 @@ style:
         - '#0077BB'
         - '#EE7733'
       line-width: 4
-  extends: https://api.protomaps.com/styles/v5/dark/en.json?key=f8eceeaad6896c92
+  extends: https://styles.trailsta.sh/dark-matter.json
 ---
 [out:json][timeout:300];
 // Cycling infrastructure - colored by edit date
