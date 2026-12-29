@@ -29,3 +29,7 @@ This repository is my love letter to [Ultra](https://overpass-ultra.us/docs/). T
 | [Tracking-Edits-By-Users-Cycling.ultra](UltraFiles/Tracking-Edits-By-Users-Cycling.ultra) | Colors cycling infrastructure by whether the last editor is in a specified group of users. Blue for group members, orange for others. | [Load in Ultra](https://overpass-ultra.us/#m=15.14/37.511962/-77.473624&query=url:https://raw.githubusercontent.com/watmildon/i-love-ultra/main/UltraFiles/Tracking-Edits-By-Users-Cycling.ultra) |
 | [Tracking-Recent-Edits-Cycling.ultra](UltraFiles/Tracking-Recent-Edits-Cycling.ultra) | Colors cycling infrastructure by edit date. Blue for edits on or after 2024-01-01, orange for older edits. | [Load in Ultra](https://overpass-ultra.us/#m=15.14/37.511962/-77.473624&query=url:https://raw.githubusercontent.com/watmildon/i-love-ultra/main/UltraFiles/Tracking-Recent-Edits-Cycling.ultra) |
 | [Voronoi-HighSchool.ultra](UltraFiles/Voronoi-HighSchool.ultra) | Generates Voronoi polygons around high schools showing nearest-school service areas. | [Load in Ultra](https://overpass-ultra.us/#query=url:https://raw.githubusercontent.com/watmildon/i-love-ultra/main/UltraFiles/Voronoi-HighSchool.ultra) |
+
+## License
+
+[MIT](LICENSE). Maps you make with these files use OpenStreetMap data, © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
